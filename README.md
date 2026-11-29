@@ -23,13 +23,17 @@ Bedrock players who join through Geyser can use every part of CE3. On Premium 1.
 
 On CE3 1.15.0 and newer, with [Histoblock](https://www.jhprojects.dev/histoblock) 0.7.0 or newer installed, CE3 reads its history for tracking. Mining quests only count blocks no player placed, even across restarts, and a kill Minecraft gives no one credit for (TNT a player lit, for example) counts for the player who caused it, in kill quests and mob EXP. From CE3 1.15.1 with Histoblock 1.1.0, that kill is paid the moment the mob dies, and place quests skip a block placed where you broke your own placed block in the last 10 minutes. CE3 keeps all of its own data either way. Set `HistoblockSupport: false` in config.yml to leave it off.
 
+### Permissions and LuckPerms
+
+On CE3 1.16.0 and newer, every `/ce` command has its own permission node, so any permission plugin can grant or deny each one. `customenchants.player` covers every player command and `customenchants.admin` every admin command, and the defaults are the same as before: players get the player commands, ops the admin ones. With [LuckPerms](https://luckperms.net) installed, each player's CE3 class is also the `ce3:class` context (`warrior`, `archer`, `wizard` or `none`), so anything can be granted per class, e.g. `/lp group default permission set essentials.fly true ce3:class=wizard`. Set `LuckPermsSupport: false` in config.yml to leave the context out. The full node list is on the plugin page.
+
 ### Quick start
 
 Install the jar, start the server, join as an op and type `/ce setup`. The menu picks a play style, switches features on or off, places shops with one click and changes the common settings, all written into `config.yml` for you. The full guide is on the [plugin page](https://www.jhprojects.dev/customenchantments3).
 
 ### Configuration
 
-- [config.yml](/config/default/config.yml) - `default` | v1.15.1
+- [config.yml](/config/default/config.yml) - `default` | v1.16.0
 
 ### Language
 

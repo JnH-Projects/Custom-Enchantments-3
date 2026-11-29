@@ -16,7 +16,7 @@
 #    ╚══════╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═════╝
 #  Developed by: JayMar921
 #  Contributors: Sekai47, MikaPikaChu, JhonoBrine
-Config_Ver: '1.15.1'
+Config_Ver: '1.16.0'
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 #                 [QUICK START] [1.12.0]
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
@@ -66,8 +66,14 @@ ShowActionBar: true
 # Default Setting: false (Enables Aternos users with OP roles to set up with ease)
 # If setting is `false`
 # - Player with OP role can use admin commands.
+# - [1.16.0] So can anyone your permission plugin
+#   gives customenchants.admin, or one of the
+#   customenchants.admin.* nodes, to.
 # If setting is `true`
 # - Only Players that is listed in authorization.yml can use admin commands.
+# - [1.16.0] The list wins over the permission
+#   plugin for admin nodes. Player nodes are
+#   still read from it.
 EnableAuthorizationYML: false
 # [1.8.1] About 20 seconds after an admin joins
 # (an op, or anyone with customenchants.admin)
@@ -865,6 +871,23 @@ AuraSkillsRequirementList: []
 #    last 10 minutes.
 # Nothing happens on a server without Histoblock.
 HistoblockSupport: true
+# ------------------------------------------------
+#                 LuckPerms [1.16.0]
+# ------------------------------------------------
+# Every /ce command has its own permission node,
+# listed in the plugin page's documentation and
+# shown in the LuckPerms editor. They work with
+# any permission plugin and need nothing here.
+#   customenchants.player  every player command
+#   customenchants.admin   every admin command
+# With LuckPerms installed, CE3 also adds the
+# context ce3:class (warrior, archer, wizard or
+# none), so anything can be granted per class:
+#   /lp group default permission set
+#     essentials.fly true ce3:class=wizard
+# false leaves the context out. The nodes still
+# work either way.
+LuckPermsSupport: true
 # ------------------------------------------------
 #             Player Languages [1.10.0]
 # ------------------------------------------------
