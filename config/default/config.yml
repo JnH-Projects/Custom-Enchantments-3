@@ -189,13 +189,12 @@ Modules:
 #   2. Under AUTO UPDATE KEY, press COPY CONFIG
 #      and paste it over the block below, or copy
 #      your username and key in by hand.
-#   3. Restart the server. After /ce reload the
-#      new values are used from the next daily
-#      check.
+#   3. /ce reload, or restart the server.
 #
 # What it does:
-#   Once a day, and on boot, CE3 asks the site
-#   for the newest version. If it is newer than
+#   About a minute after the server starts, and
+#   then every check-interval-hours, CE3 asks the
+#   site for the newest version. If it is newer than
 #   the one running, the jar is downloaded,
 #   checked (size, checksum, plugin name and
 #   version) and saved into the server's update
@@ -217,6 +216,10 @@ Modules:
 #   auto update did not fetch it. Copies bought
 #   on Spigot have no key, so they always get
 #   the notice.
+#   A wrong key or username, or an account with
+#   no purchase on the site, stops the checks
+#   until you fix it and /ce reload, so a bad
+#   key is not sent over and over.
 #
 # Needs Modules.UpdateChecker: true. With that
 # off, nothing is looked for or downloaded.
@@ -224,16 +227,22 @@ Modules:
 # Back up plugins/CustomEnchantments3 before you
 # restart into a new version, as with any update.
 #
-# enabled   true to download updates
-# username  your jhprojects.dev username
-# key       your update key, starts with jhpau_.
-#           Treat it like a password. If it gets
-#           out, make a new one on your account
-#           page and paste the new one here.
+# enabled               true to download updates
+# username              your jhprojects.dev
+#                       username
+# key                   your update key, starts
+#                       with jhpau_. Treat it
+#                       like a password. If it
+#                       gets out, make a new one
+#                       on your account page and
+#                       paste the new one here.
+# check-interval-hours  hours between checks,
+#                       1 or more. Default 6.
 auto-update:
   enabled: false
   username: ""
   key: ""
+  check-interval-hours: 6
 # What a price that ends in 'C' becomes when
 # Modules.Economy is off. Ignored while it is on.
 #   levels   the book is sold for experience levels,
