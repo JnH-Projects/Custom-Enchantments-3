@@ -16,7 +16,7 @@
 #    ╚══════╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═════╝
 #  Developed by: JayMar921
 #  Contributors: Sekai47, MikaPikaChu, JhonoBrine
-Config_Ver: '1.16.1'
+Config_Ver: '1.16.2'
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 #                 [QUICK START] [1.12.0]
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
@@ -165,7 +165,8 @@ BedrockForms: true
 # UpdateChecker
 #   The version check against Spigot and the
 #   JHProjects site on boot and when an admin joins.
-#   Off means no outbound request.
+#   Off means no outbound request, and turns the
+#   auto-update block below off too.
 Modules:
   Economy: true
   Progression: true
@@ -175,6 +176,73 @@ Modules:
   Allies: true
   Tutorial: true
   UpdateChecker: true
+# -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+#            [AUTO UPDATE] [1.16.2]
+# -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+# Premium only, for copies bought on
+# jhprojects.dev. Lets the plugin download new
+# versions of itself.
+#
+# How to set it up:
+#   1. Log in at https://www.jhprojects.dev and
+#      open your account page.
+#   2. Under AUTO UPDATE KEY, press COPY CONFIG
+#      and paste it over the block below, or copy
+#      your username and key in by hand.
+#   3. /ce reload, or restart the server.
+#
+# What it does:
+#   About a minute after the server starts, and
+#   then every check-interval-hours, CE3 asks the
+#   site for the newest version. If it is newer than
+#   the one running, the jar is downloaded,
+#   checked (size, checksum, plugin name and
+#   version) and saved into the server's update
+#   folder, plugins/update/ by default, under
+#   the same file name as the jar you run now.
+#   The server swaps it in on the NEXT restart.
+#   Nothing is replaced while the server runs,
+#   and CE3 never restarts the server for you.
+#   Admins are told when a download is waiting.
+#   Pre-releases (1.17.0-RC1 and the like) are
+#   never installed this way.
+#
+# When it cannot download:
+#   Switched off, key or username missing or
+#   wrong, the key revoked, the site down, or
+#   this is the Lite version: admins get the
+#   usual update notice instead, with links to
+#   jhprojects.dev and Spigot, and the reason
+#   auto update did not fetch it. Copies bought
+#   on Spigot have no key, so they always get
+#   the notice.
+#   A wrong key or username, or an account with
+#   no purchase on the site, stops the checks
+#   until you fix it and /ce reload, so a bad
+#   key is not sent over and over.
+#
+# Needs Modules.UpdateChecker: true. With that
+# off, nothing is looked for or downloaded.
+#
+# Back up plugins/CustomEnchantments3 before you
+# restart into a new version, as with any update.
+#
+# enabled               true to download updates
+# username              your jhprojects.dev
+#                       username
+# key                   your update key, starts
+#                       with jhpau_. Treat it
+#                       like a password. If it
+#                       gets out, make a new one
+#                       on your account page and
+#                       paste the new one here.
+# check-interval-hours  hours between checks,
+#                       1 or more. Default 6.
+auto-update:
+  enabled: false
+  username: ""
+  key: ""
+  check-interval-hours: 6
 # What a price that ends in 'C' becomes when
 # Modules.Economy is off. Ignored while it is on.
 #   levels   the book is sold for experience levels,

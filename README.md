@@ -27,13 +27,17 @@ On CE3 1.15.0 and newer, with [Histoblock](https://www.jhprojects.dev/histoblock
 
 On CE3 1.16.0 and newer, every `/ce` command has its own permission node, so any permission plugin can grant or deny each one. `customenchants.player` covers every player command and `customenchants.admin` every admin command, and the defaults are the same as before: players get the player commands, ops the admin ones. With [LuckPerms](https://luckperms.net) installed, each player's CE3 class is also the `ce3:class` context (`warrior`, `archer`, `wizard` or `none`), so anything can be granted per class, e.g. `/lp group default permission set essentials.fly true ce3:class=wizard`. Set `LuckPermsSupport: false` in config.yml to leave the context out. The full node list is on the plugin page.
 
+### Auto update
+
+On CE3 1.16.2 and newer, Premium bought on [JHProjects.dev](https://www.jhprojects.dev/customenchantments3) can update itself. Open your account page on the site, press COPY CONFIG under Auto update key and paste the `auto-update` block into config.yml. When a new version is out, CE3 downloads it into the server's update folder (`plugins/update/` by default) and the server installs it on the next restart. Without a key, or on Lite, admins get the usual update notice with links to the site and Spigot. It needs `Modules.UpdateChecker: true`.
+
 ### Quick start
 
 Install the jar, start the server, join as an op and type `/ce setup`. The menu picks a play style, switches features on or off, places shops with one click and changes the common settings, all written into `config.yml` for you. The full guide is on the [plugin page](https://www.jhprojects.dev/customenchantments3).
 
 ### Configuration
 
-- [config.yml](/config/default/config.yml) - `default` | v1.16.1
+- [config.yml](/config/default/config.yml) - `default` | v1.16.2
 
 ### Language
 
