@@ -4,7 +4,7 @@ This repository contains the plugin's default and custom configuration. You can 
 
 ### Server compatibility
 
-CE3 runs on Spigot and Paper from 1.16.5 to 26.3, and on Folia from 1.19.4 to 26.3 (CE3 1.11.0 and newer). Java 16 or newer. A few parts need a newer Minecraft than 1.16.5, and on an older server they are switched off with a note to admins on join and to players who reach for them:
+CE3 runs on Spigot and Paper from 1.16.5 to 26.4.1, and on Folia from 1.19.4 to 26.3 (CE3 1.11.0 and newer). Java 16 or newer. A few parts need a newer Minecraft than 1.16.5, and on an older server they are switched off with a note to admins on join and to players who reach for them:
 
 | Feature | Needs |
 | --- | --- |
@@ -37,7 +37,7 @@ Install the jar, start the server, join as an op and type `/ce setup`. The menu 
 
 ### Configuration
 
-- [config.yml](/config/default/config.yml) - `default` | v1.16.4
+- [config.yml](/config/default/config.yml) - `default` | v1.16.5
 
 ### Language
 
