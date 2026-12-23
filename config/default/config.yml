@@ -16,7 +16,7 @@
 #    ╚══════╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═════╝
 #  Developed by: JayMar921
 #  Contributors: Sekai47, MikaPikaChu, JhonoBrine
-Config_Ver: '1.16.5'
+Config_Ver: '1.17.0'
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 #                 [QUICK START] [1.12.0]
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
@@ -716,6 +716,59 @@ Pinshot_AGILITY: 35
 Riptusk_STRENGTH: 30
 Spitecoil_STRENGTH: 40
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+#      [History Enchantment Price] [1.17.0]
+# -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+# The 25 history books added in 1.17.0 (Premium).
+# Each one reads what the Histoblock plugin
+# recorded: who placed a block, who hit a mob
+# first, how old a sword is. Without Histoblock
+# they stay in the shop, but a click explains what
+# is missing and sells nothing. Same price rules as
+# above: 0 disables a book, a trailing 'C' prices
+# it in RACO.
+Firstcut: 58
+Woundcount: 62
+Bloodfeud: 66
+Heirloom: 70
+Deedholder: 60
+Deathtally: 56
+Spoilshare: 54
+Edgeclaim: 52
+Huntlog: 64
+Chainwake: 58
+Battlescar: 66
+Grudgeward: 58
+Oldguard: 60
+Gravewise: 56
+Homeground: 54
+Wornroad: 50
+Worldworn: 56
+Gatekeeper: 52
+Gravecall: 44
+Trailreader: 40
+Masonbond: 62
+Wildseam: 60
+Oldgrowth: 54
+Unmake: 48
+Keyhole: 46
+# [1.17.0] skill requirements
+Firstcut_STRENGTH: 30
+Woundcount_STRENGTH: 35
+Bloodfeud_STRENGTH: 40
+Heirloom_STRENGTH: 35
+Deedholder_STRENGTH: 30
+Deathtally_STRENGTH: 30
+Spoilshare_AGILITY: 25
+Edgeclaim_AGILITY: 30
+Huntlog_AGILITY: 40
+Chainwake_STRENGTH: 30
+Battlescar_STRENGTH: 40
+Grudgeward_STRENGTH: 30
+Oldguard_INTELLIGENCE: 30
+Gravewise_INTELLIGENCE: 25
+Wornroad_AGILITY: 25
+Masonbond_STRENGTH: 30
+# -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 #              [QUEST and CURRENCY]
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 SelectQuestCoolDown: 500
@@ -937,6 +990,13 @@ AuraSkillsRequirementList: []
 #    quests skip a block placed where the same
 #    player broke their own placed block in the
 #    last 10 minutes.
+#  - [1.17.0] Block break EXP is not paid for a
+#    block a player placed, so placing and
+#    breaking the same block farms nothing. Grown
+#    crops still pay.
+#  - [1.17.0] The 25 history books (Premium) read
+#    it. With this off they act as if Histoblock
+#    were not installed.
 # Nothing happens on a server without Histoblock.
 HistoblockSupport: true
 # ------------------------------------------------
