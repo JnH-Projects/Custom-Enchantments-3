@@ -39,7 +39,7 @@ Install the jar, start the server, join as an op and type `/ce setup`. The menu 
 
 ### Configuration
 
-- [config.yml](/config/default/config.yml) - `default` | v1.17.0
+- [config.yml](/config/default/config.yml) - `default` | v1.17.1
 
 ### Language
 
