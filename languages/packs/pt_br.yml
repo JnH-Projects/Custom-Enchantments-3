@@ -7,7 +7,7 @@ Language:
   Code: pt_br
   Name: "Português (Brasil)"
   EnglishName: "Portuguese (Brazil)"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "Árvore de Habilidades"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "colocou"
   KeyholeRestored: "restaurou"
   KeyholeNone: "Nada registrado para este contêiner."
+  Ringbreaker: "Rompe-cerco"
+  RingbreakerLore: "Bate mais forte quanto mais inimigos estiverem ao seu redor"
+  Turnshaft: "Devolve-flecha"
+  TurnshaftLore: "A flecha que você bloqueia volta para quem a disparou"
+  Warhoof: "Casco de Guerra"
+  WarhoofLore: "Um cavalo em disparada atropela os mobs no caminho"
+  Gaffline: "Linha de Arpéu"
+  GafflineLore: "Recolha um anzol preso em um bloco para se puxar até ele"
+  Kinthread: "Fio Fraterno"
+  KinthreadLore: "Cura e protege um aliado próximo que está à beira da morte"

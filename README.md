@@ -25,6 +25,8 @@ On CE3 1.15.0 and newer, with [Histoblock](https://www.jhprojects.dev/histoblock
 
 Premium 1.17.0 adds 25 history enchantments that read Histoblock: weapons that hit harder against whoever killed you lately or the more blows a mob has taken, armour that hardens with your days on the server, boots that run faster on well walked paths, and tools that see who placed a block or last opened a chest. They sit behind the clock in the shop. Without Histoblock the books still show, and buying one tells the player Histoblock is needed and where to get it. Most need Histoblock 0.7.0, the combat ones 1.1.0 and Keyhole 1.3.0. Crop and block break EXP also skips blocks a player placed when Histoblock tracks them.
 
+Premium 1.18.0 adds five more: Ringbreaker for spears and maces, Turnshaft for shields, Warhoof for horse armor, Gaffline for fishing rods and Kinthread for chestplates. Both editions work with MythicMobs 5: a mob file can drop CE3 books, treasures and RACO, and run enchantment effects as a skill.
+
 ### Permissions and LuckPerms
 
 On CE3 1.16.0 and newer, every `/ce` command has its own permission node, so any permission plugin can grant or deny each one. `customenchants.player` covers every player command and `customenchants.admin` every admin command, and the defaults are the same as before: players get the player commands, ops the admin ones. With [LuckPerms](https://luckperms.net) installed, each player's CE3 class is also the `ce3:class` context (`warrior`, `archer`, `wizard` or `none`), so anything can be granted per class, e.g. `/lp group default permission set essentials.fly true ce3:class=wizard`. Set `LuckPermsSupport: false` in config.yml to leave the context out. The full node list is on the plugin page.
@@ -39,7 +41,7 @@ Install the jar, start the server, join as an op and type `/ce setup`. The menu 
 
 ### Configuration
 
-- [config.yml](/config/default/config.yml) - `default` | v1.17.1
+- [config.yml](/config/default/config.yml) - `default` | v1.18.0
 
 ### Language
 

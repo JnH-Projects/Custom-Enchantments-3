@@ -7,7 +7,7 @@ Language:
   Code: id_id
   Name: "Bahasa Indonesia"
   EnglishName: "Indonesian"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "Pohon Keahlian"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "memasangnya"
   KeyholeRestored: "memulihkannya"
   KeyholeNone: "Tidak ada catatan untuk wadah ini."
+  Ringbreaker: "Pemecah Kepungan"
+  RingbreakerLore: "Pukulan makin keras saat makin banyak musuh di sekitarmu"
+  Turnshaft: "Panah Balik"
+  TurnshaftLore: "Panah yang kamu tangkis terbang kembali ke penembaknya"
+  Warhoof: "Tapal Perang"
+  WarhoofLore: "Kuda yang berlari kencang menginjak mob di jalurnya"
+  Gaffline: "Tali Kait"
+  GafflineLore: "Gulung kail yang tersangkut di blok untuk menarik dirimu ke sana"
+  Kinthread: "Benang Saudara"
+  KinthreadLore: "Menyembuhkan dan melindungi sekutu di dekatmu yang hampir mati"

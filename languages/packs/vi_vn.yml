@@ -7,7 +7,7 @@ Language:
   Code: vi_vn
   Name: "Tiếng Việt"
   EnglishName: "Vietnamese"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "Cây kỹ năng"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "đặt nó"
   KeyholeRestored: "khôi phục nó"
   KeyholeNone: "Không có ghi chép nào cho vật chứa này."
+  Ringbreaker: "Phá vòng vây"
+  RingbreakerLore: "Đánh mạnh hơn khi càng nhiều kẻ địch vây quanh bạn"
+  Turnshaft: "Trả mũi tên"
+  TurnshaftLore: "Mũi tên bạn chặn được bay ngược về phía kẻ đã bắn"
+  Warhoof: "Vó chiến mã"
+  WarhoofLore: "Ngựa đang phi nhanh giẫm đạp mob trên đường đi"
+  Gaffline: "Dây móc kéo"
+  GafflineLore: "Thu lưỡi câu mắc vào khối để kéo mình tới đó"
+  Kinthread: "Sợi chỉ thân tình"
+  KinthreadLore: "Hồi máu và che chở đồng minh ở gần đang cận kề cái chết"

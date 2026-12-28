@@ -7,7 +7,7 @@ Language:
   Code: fr_fr
   Name: "Français"
   EnglishName: "French"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "Arbre de compétences"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "l'a posé"
   KeyholeRestored: "l'a restauré"
   KeyholeNone: "Rien d'enregistré pour ce conteneur."
+  Ringbreaker: "Brise-cercle"
+  RingbreakerLore: "Frappe plus fort quand plus d'ennemis vous entourent"
+  Turnshaft: "Renvoi de flèche"
+  TurnshaftLore: "Une flèche bloquée repart vers celui qui l'a tirée"
+  Warhoof: "Sabot de guerre"
+  WarhoofLore: "Un cheval lancé piétine les mobs sur son passage"
+  Gaffline: "Ligne-grappin"
+  GafflineLore: "Ramenez un hameçon accroché à un bloc pour vous tirer vers lui"
+  Kinthread: "Fil fraternel"
+  KinthreadLore: "Soigne et protège un allié proche qui est au bord de la mort"

@@ -1,6 +1,6 @@
 # Language data, modify you can modify this file
 # Deleting this 'lang.yml' file, the plugin generates a new one
-# English, as CE3 1.17.0 writes it. Copy it over plugins/CustomEnchantments3/lang.yml
+# English, as CE3 1.18.0 writes it. Copy it over plugins/CustomEnchantments3/lang.yml
 # to reset the built in language. For a second language use a pack instead, see languages/README.md.
 LanguageCode: en_us
 LanguageName: English
@@ -1011,3 +1011,13 @@ LANGUAGE:
   KeyholePlaced: "placed it"
   KeyholeRestored: "restored it"
   KeyholeNone: "Nothing on record for this container."
+  Ringbreaker: "Ringbreaker"
+  RingbreakerLore: "Hits harder the more enemies stand around you"
+  Turnshaft: "Turnshaft"
+  TurnshaftLore: "An arrow you block flies back at whoever shot it"
+  Warhoof: "Warhoof"
+  WarhoofLore: "A horse at speed tramples the mobs in its way"
+  Gaffline: "Gaffline"
+  GafflineLore: "Reel in a hook stuck in a block to pull yourself to it"
+  Kinthread: "Kinthread"
+  KinthreadLore: "Heals and shields a nearby ally who is close to death"

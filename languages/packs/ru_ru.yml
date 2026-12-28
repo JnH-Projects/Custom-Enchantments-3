@@ -7,7 +7,7 @@ Language:
   Code: ru_ru
   Name: "Русский"
   EnglishName: "Russian"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "Древо навыков"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "поставил"
   KeyholeRestored: "восстановил"
   KeyholeNone: "Для этого контейнера ничего не записано."
+  Ringbreaker: "Прорыв окружения"
+  RingbreakerLore: "Бьёт тем сильнее, чем больше врагов вокруг вас"
+  Turnshaft: "Возврат стрелы"
+  TurnshaftLore: "Отражённая щитом стрела летит обратно в стрелка"
+  Warhoof: "Боевое копыто"
+  WarhoofLore: "Лошадь на полном скаку топчет мобов на своём пути"
+  Gaffline: "Крюк-леса"
+  GafflineLore: "Смотайте леску с крючком, зацепившимся за блок, и вас притянет к нему"
+  Kinthread: "Нить родства"
+  KinthreadLore: "Лечит и защищает ближайшего союзника, который при смерти"
