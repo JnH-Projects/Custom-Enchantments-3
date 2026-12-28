@@ -7,7 +7,7 @@ Language:
   Code: zh_cn
   Name: "简体中文"
   EnglishName: "Chinese (Simplified)"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "技能树"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "放置过它"
   KeyholeRestored: "恢复过它"
   KeyholeNone: "这个容器没有任何记录。"
+  Ringbreaker: "破围"
+  RingbreakerLore: "周围的敌人越多，攻击越强"
+  Turnshaft: "回矢"
+  TurnshaftLore: "被你格挡的箭会飞回射箭者"
+  Warhoof: "战蹄"
+  WarhoofLore: "疾驰的马会践踏挡路的怪物"
+  Gaffline: "钩索"
+  GafflineLore: "收回钩在方块上的鱼钩，把自己拉过去"
+  Kinthread: "亲缘之线"
+  KinthreadLore: "治疗并保护附近濒死的盟友"

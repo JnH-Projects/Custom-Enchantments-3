@@ -7,7 +7,7 @@ Language:
   Code: ja_jp
   Name: "日本語"
   EnglishName: "Japanese"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "スキルツリー"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "置きました"
   KeyholeRestored: "復元しました"
   KeyholeNone: "このコンテナには記録がありません。"
+  Ringbreaker: "包囲破り"
+  RingbreakerLore: "周りの敵が多いほど攻撃が強くなる"
+  Turnshaft: "矢返し"
+  TurnshaftLore: "盾で防いだ矢が撃った相手に飛んで帰る"
+  Warhoof: "軍馬の蹄"
+  WarhoofLore: "全力で走る馬が行く手のモブを踏みつける"
+  Gaffline: "鉤縄"
+  GafflineLore: "ブロックに引っかかった針を巻くと、そこへ引き寄せられる"
+  Kinthread: "絆の糸"
+  KinthreadLore: "近くで倒れそうな仲間を回復し、守る"

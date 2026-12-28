@@ -7,7 +7,7 @@ Language:
   Code: ko_kr
   Name: "한국어"
   EnglishName: "Korean"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "스킬 트리"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "놓았습니다"
   KeyholeRestored: "복원했습니다"
   KeyholeNone: "이 보관함에는 기록이 없습니다."
+  Ringbreaker: "포위 파괴"
+  RingbreakerLore: "주변에 적이 많을수록 더 강하게 공격함"
+  Turnshaft: "화살 되돌리기"
+  TurnshaftLore: "막아 낸 화살이 쏜 상대에게 되돌아감"
+  Warhoof: "전투 발굽"
+  WarhoofLore: "빠르게 달리는 말이 앞을 막는 몹을 짓밟음"
+  Gaffline: "갈고리 줄"
+  GafflineLore: "블록에 걸린 낚싯바늘을 감으면 그쪽으로 끌려감"
+  Kinthread: "유대의 실"
+  KinthreadLore: "죽기 직전인 가까운 동맹을 치료하고 보호함"

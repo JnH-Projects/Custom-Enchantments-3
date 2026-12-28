@@ -7,7 +7,7 @@ Language:
   Code: es_es
   Name: "Español"
   EnglishName: "Spanish"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "Árbol de habilidades"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "lo colocó"
   KeyholeRestored: "lo restauró"
   KeyholeNone: "No hay nada registrado para este contenedor."
+  Ringbreaker: "Rompecercos"
+  RingbreakerLore: "Golpea más fuerte cuantos más enemigos te rodean"
+  Turnshaft: "Devuelveflechas"
+  TurnshaftLore: "La flecha que bloqueas vuelve hacia quien la disparó"
+  Warhoof: "Casco de guerra"
+  WarhoofLore: "Un caballo a la carrera arrolla a los mobs que encuentra en su camino"
+  Gaffline: "Sedal de garfio"
+  GafflineLore: "Recoge un anzuelo clavado en un bloque para tirar de ti hacia él"
+  Kinthread: "Hilo fraterno"
+  KinthreadLore: "Cura y protege a un aliado cercano que está a punto de morir"

@@ -16,7 +16,7 @@
 #    ╚══════╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═════╝
 #  Developed by: JayMar921
 #  Contributors: Sekai47, MikaPikaChu, JhonoBrine
-Config_Ver: '1.17.1'
+Config_Ver: '1.18.0'
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 #                 [QUICK START] [1.12.0]
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
@@ -716,6 +716,21 @@ Pinshot_AGILITY: 35
 Riptusk_STRENGTH: 30
 Spitecoil_STRENGTH: 40
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+#          [Enchantment Price] [1.18.0]
+# -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+# The five books added in 1.18.0 (Premium). Same
+# price rules as above: 0 disables a book, a
+# trailing 'C' prices it in RACO.
+Ringbreaker: 62
+Turnshaft: 64
+Warhoof: 50
+Gaffline: 46
+Kinthread: 60
+# [1.18.0] skill requirements
+Ringbreaker_STRENGTH: 35
+Turnshaft_AGILITY: 30
+Kinthread_INTELLIGENCE: 30
+# -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 #      [History Enchantment Price] [1.17.0]
 # -+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 # The 25 history books added in 1.17.0 (Premium).
@@ -1016,6 +1031,22 @@ HistoblockSupport: true
 # false leaves the context out. The nodes still
 # work either way.
 LuckPermsSupport: true
+# ------------------------------------------------
+#                MythicMobs [1.18.0]
+# ------------------------------------------------
+# With MythicMobs 5 installed, its own files can
+# use CE3. In a mob's Drops:
+#   - ce3book{enchant=bleed;level=1to3} 1 0.10
+#   - ce3book{enchant=random} 1 0.05
+#   - ce3treasure{name=random} 1 0.02
+#   - ce3raco 25 1
+# and in its Skills:
+#   - ce3enchant{name=bleed;level=3} @target ~onAttack
+# Write names without spaces, loam_sense or
+# LoamSense. An unknown name is reported in the
+# console. Run '/mm reload' after changing this.
+# Nothing happens on a server without MythicMobs.
+MythicMobsSupport: true
 # ------------------------------------------------
 #             Player Languages [1.10.0]
 # ------------------------------------------------

@@ -7,7 +7,7 @@ Language:
   Code: de_de
   Name: "Deutsch"
   EnglishName: "German"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["JayMar921"]
 Messages:
   SkillTree: "Fertigkeitsbaum"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "sie platziert"
   KeyholeRestored: "sie wiederhergestellt"
   KeyholeNone: "Für diesen Behälter ist nichts verzeichnet."
+  Ringbreaker: "Ringbrecher"
+  RingbreakerLore: "Trifft härter, je mehr Gegner um dich herum stehen"
+  Turnshaft: "Pfeilkehre"
+  TurnshaftLore: "Ein geblockter Pfeil fliegt zum Schützen zurück"
+  Warhoof: "Kriegshuf"
+  WarhoofLore: "Ein Pferd in vollem Lauf trampelt Mobs in seinem Weg nieder"
+  Gaffline: "Enterleine"
+  GafflineLore: "Hole einen Haken ein, der an einem Block hängt, und zieh dich zu ihm"
+  Kinthread: "Sippenfaden"
+  KinthreadLore: "Heilt und schützt einen nahen Verbündeten, der dem Tod nahe ist"

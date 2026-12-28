@@ -7,7 +7,7 @@ Language:
   Code: nl_nl
   Name: "Nederlands"
   EnglishName: "Dutch"
-  Version: "1.17.0"
+  Version: "1.18.0"
   Translators: ["Crumbless"]
 Messages:
   SkillTree: "Vaardigheidsboom"
@@ -1016,3 +1016,13 @@ Messages:
   KeyholePlaced: "hem geplaatst"
   KeyholeRestored: "hem hersteld"
   KeyholeNone: "Niets bekend voor deze container."
+  Ringbreaker: "Kringbreker"
+  RingbreakerLore: "Slaat harder naarmate er meer vijanden om je heen staan"
+  Turnshaft: "Pijlkeer"
+  TurnshaftLore: "Een geblokte pijl vliegt terug naar wie hem afschoot"
+  Warhoof: "Oorlogshoef"
+  WarhoofLore: "Een paard op volle snelheid vertrapt de mobs op zijn weg"
+  Gaffline: "Enterlijn"
+  GafflineLore: "Haal een haak binnen die aan een blok vastzit om jezelf ernaartoe te trekken"
+  Kinthread: "Verwantendraad"
+  KinthreadLore: "Geneest en beschermt een bondgenoot in de buurt die bijna dood is"
